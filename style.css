@@ -1,0 +1,122 @@
+/* ======== Global Styles ======== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #000 0%, #0b0f19 100%);
+  overflow-x: hidden;
+}
+
+.text-neon {
+  color: #00bfff;
+}
+
+.text-neon-glow {
+  color: #00bfff;
+  text-shadow: 0 0 10px #00bfff, 0 0 20px #0077ff;
+}
+
+/* ======== Navbar ======== */
+.glass-nav {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 123, 255, 0.3);
+}
+
+/* ======== Hero Section ======== */
+.hero-section {
+  height: 80vh;
+  background: radial-gradient(circle at center, #001029, #000);
+  position: relative;
+  padding: 80px 20px;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+  opacity: 0.15;
+}
+
+/* ======== Product Cards ======== */
+.card {
+  background: linear-gradient(180deg, #0d1117 0%, #0a0d14 100%);
+  border: 1px solid #1f6feb;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.15);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  padding: 0.4rem;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 35px rgba(0, 123, 255, 0.4);
+}
+
+.card img {
+  height: 170px; /* smaller image size */
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.card-body {
+  padding: 0.8rem;
+}
+
+.card-title {
+  font-weight: 600;
+  color: #58a6ff;
+  font-size: 0.95rem;
+}
+
+.card-text {
+  color: #8b949e;
+  font-size: 0.85rem;
+}
+
+.price {
+  font-size: 1rem;
+  color: #00bfff;
+  font-weight: 600;
+}
+
+.btn-outline-primary {
+  border-color: #0077ff;
+  color: #00bfff;
+  font-size: 0.8rem;
+}
+
+.btn-outline-primary:hover {
+  background: #0077ff;
+  color: #fff;
+}
+
+/* ======== Footer ======== */
+footer {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 992px) {
+  .card img {
+    height: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 60vh;
+  }
+  .card img {
+    height: 130px;
+  }
+  .card-title {
+    font-size: 0.9rem;
+  }
+  .price {
+    font-size: 0.9rem;
+  }
+}
